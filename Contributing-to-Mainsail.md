@@ -54,12 +54,13 @@ onPersonUpdate // if current use case has more than one context, specify the con
 
 **DO NOT 🚫**
 ```js
-isLoading // usage of "is" is debatable here, if there is no ambiguity that the prop would be a boolean, we could just leave the is off however this somewhat goes against the "be explicit" principle.
+loading // As a boolean, usage of "is" is debatable here, if there is no ambiguity that the prop would be a boolean, we could just leave the is off however this somewhat goes against the "be explicit" principle.
 ```
 
 **DO ✅**
 ```js
-isLoading // prefixing boolean props with "is" can help immediately infer that this should expect a boolean. ```
+isLoading // prefixing boolean props with "is" can help immediately infer that this should expect a boolean.
+```
 
 **DO NOT 🚫**
 ```js
