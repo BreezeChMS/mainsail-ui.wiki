@@ -10,11 +10,15 @@ For example, boolean prop type naming is enforced by eslint.
 
 Once you run `yarn install` on the project, you should have the necessary linters and plugins for the project **but** you will still need to install the editor plugin to enable operation during editing.
 
-[https://github.com/Microsoft/vscode-eslint](https://github.com/Microsoft/vscode-eslint) is the recommended plugin for VS Code.
 
-Once installed (an app restart may be necessary), you should see linting take place inline and this can also be confirmed by opening your terminal with <kbd>ctrl</kbd> + <kbd>~</kbd> and you should see the **PROBLEMS** tab display output (if there's an actual issue).
+### Install the Editor Plugins
 
-**For Example**
+- [ESlint Plugin](https://github.com/Microsoft/vscode-eslint): recommended for linting VS Code.
+- [Prettier Plugin](https://github.com/prettier/prettier-vscode): recommended for _format on save_ functionality.
+
+Once installed (an app restart may be necessary), you should see linting take place inline and this can also be confirmed by opening your terminal with <kbd>ctrl</kbd> + <kbd>~</kbd> and you should see the **PROBLEMS** tab display output (if there's an actual issue). You can test this by naming a prop wrong (see previous screen).
+
+**Example**
 
 ![image](https://user-images.githubusercontent.com/30707961/107783977-e5fae580-6d18-11eb-9894-fff68d201db4.png)
 
