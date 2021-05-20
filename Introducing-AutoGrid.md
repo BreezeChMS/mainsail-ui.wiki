@@ -242,5 +242,5 @@ AutoGrid is a flexible super tool that gives you the ability to layout simple or
 
 Play around in the demo sandbox here.
 
-[Basic Playground Example](https://stackblitz.com/edit/mainsail-grid-demo?file=src%2FApp.js)
-[Advanced Playground Example](https://stackblitz.com/edit/mainsail-advanced-grid-form)
+- [Basic Playground Example](https://stackblitz.com/edit/mainsail-grid-demo?file=src%2FApp.js)
+- [Advanced Playground Example](https://stackblitz.com/edit/mainsail-advanced-grid-form)
