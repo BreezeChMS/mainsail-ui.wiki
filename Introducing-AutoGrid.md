@@ -27,7 +27,7 @@ Let's take a look.
 
 Without much customization, AutoGrid will do its best to just arrange things automatically inside the column and row counts you specify. Don't want to specify a row count? That's fine too. 
 
-This works great for a uniform system of grid-like items like a layout of cards on screen. But it also can be configured with `colSpan` and `rowSpan` on nested items to stretch things **across** columns. This and the ability to position things **at and across any number of columns and rows** makes AutoGrid immensely powerful. You're going to have super powers by the time you are done here.
+This works great for a uniform system of grid-like items like a layout of cards on screen. But it also can be configured with `colSpan` and `rowSpan` on nested items to stretch things **across** columns and rows. This and the ability to position things **at and across any number of columns and rows** makes AutoGrid immensely powerful. You're going to have super powers by the time you are done here.
 
 ## A Dozen Options
 
