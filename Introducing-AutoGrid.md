@@ -6,11 +6,14 @@ Let's take a look at how to use this new layout component to its fullest.
 
 `<AutoGrid/>` uses CSS Grid under the hood. That might sound a little scary. But CSS Grid gives you layout superpowers.
 
-[CSS Grid](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout) allows you more control with less markup configuration than other means of styling and producing layouts.
+Why use CSS grid over flexbox or other old-school techniques?
 
-It provides a great api for producing pain-free gutters and spacing.
+**Pros:**
+- [CSS Grid](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout) allows you more control with **less actual markup** than any other means of producing responsive layouts
+- It provides a great api for producing **pain-free gutters and spacing between children**
 
-The downside, is that the overall API for CSS Grid is admittedly pretty complicated.
+**Cons:**
+- the overall API for CSS Grid is admittedly pretty complicated.
 
 That's where `<AutoGrid/>` comes in.
 
