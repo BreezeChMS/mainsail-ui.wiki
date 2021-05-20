@@ -46,7 +46,7 @@ Produces this:
 
 ![A simple grid of 12 columns](https://user-images.githubusercontent.com/30707961/119004640-bc2b0d80-b95c-11eb-9a06-b4f39c9cb22e.png)
 
-We could just as easily told it we only want two columns by doing this:
+We could have just as easily told it we only want two columns by doing this:
 
 ```jsx
 <AutoGrid cols={2} />
