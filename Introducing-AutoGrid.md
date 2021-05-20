@@ -84,7 +84,7 @@ Large column counts come in handy when you want some finer control of things ins
 
 Here's an example of a 12 column auto grid parent and a 2 (or 1 at small breakpoint) column child AutoGrid. (The Divs are there for visibility).
 
-Notice when we highlight the child AutoGrid (shown in the coral color), it only tries to take up the width of the first column of the parent grid. Yet, the divs of the child AutoGrid, are now filling in the first (and only) two columns. Nifty!
+Notice when we highlight the child AutoGrid (shown in the coral color), it only tries to take up the width of the first column of the parent grid. Yet, the divs of the child AutoGrid, are now filling in the first (and only) two columns of the nested AutoGrid. Nifty!
 
 ```jsx
 <AutoGrid cols={12} className="w-full">
