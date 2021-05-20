@@ -99,7 +99,7 @@ Notice when we highlight the child AutoGrid (shown in the coral color), it only 
 
 Now, lets introduce some superpowers.
 
-Let's move the child AutoGrid along the horizontal column axis by using `colStart`... An important distinction is that this prop applies to its position **inside** its parent. (Has no effect on its own children divs.)
+Let's move the child AutoGrid along the horizontal column axis by using `colStart`... An important distinction is that this prop on the nested AutoGrid applies to the position inside the _parent_ AutoGrid. (It has no effect on its own children divs.)
 
 ```jsx
 <AutoGrid cols={12} className="w-full">
