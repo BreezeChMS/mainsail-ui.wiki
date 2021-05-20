@@ -1,6 +1,6 @@
 # INTRODUCING: The `<AutoGrid/>` Component
 
-Let's take a look at how to use this new layout component to it's fullest.
+Let's take a look at how to use this new layout component to its fullest.
 
 ## To start things off
 
